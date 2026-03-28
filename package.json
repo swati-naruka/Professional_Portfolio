@@ -1,0 +1,17 @@
+{
+  "name": "personalportfolio",
+  "version": "1.0.0",
+  "description": "This is a portfolio which basically tells about my proffession, skills, achievements and experiences and future opportunities. Technology used in making this are HTML, CSS, Javascript, Node js. I am open to recieve feedback and your valuable comments.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.8",
+    "nodemon": "^3.0.2"
+  }
+}
